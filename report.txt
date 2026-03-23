@@ -1,0 +1,4 @@
+Log Analysis Report
+------------------
+Errors: 2
+Warnings: 2
