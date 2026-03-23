@@ -1,0 +1,8 @@
+INFO: Server started
+INFO: User logged in
+WARNING: High memory usage detected
+ERROR: Failed to connect to database
+INFO: Request processed
+ERROR: Timeout occurred
+WARNING: Disk space low
+INFO: Server shutting down
